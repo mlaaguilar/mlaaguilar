@@ -1,5 +1,3 @@
-Melanie Aguilar Jara
-
 Graduada con un Técnico Medio en Desarrollo Web. Me interesa el desarrollo front-end, el análisis de sistemas, el diseño UX/UI y el aseguramiento de calidad (QA).
 
 Me gusta entender cómo funciona un sistema, encontrar qué se puede mejorar y desarrollar interfaces que sean claras y fáciles de usar. Soy disciplinada, abierta a aprender y busco una oportunidad para aplicar mis conocimientos y seguir creciendo profesionalmente.
