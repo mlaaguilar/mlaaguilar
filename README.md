@@ -4,7 +4,7 @@ Graduada con un Técnico Medio en Desarrollo Web. Me interesa el desarrollo fron
 
 Me gusta entender cómo funciona un sistema, encontrar qué se puede mejorar y desarrollar interfaces que sean claras y fáciles de usar. Soy disciplinada, abierta a aprender y busco una oportunidad para aplicar mis conocimientos y seguir creciendo profesionalmente.
 
-#Tecnologías y herramientas
+Tecnologías y herramientas
 
 - HTML, CSS, JavaScript y Bootstrap.
 - Figma para diseñar interfaces, mockups y prototipos interactivos.
@@ -12,7 +12,7 @@ Me gusta entender cómo funciona un sistema, encontrar qué se puede mejorar y d
 - Experiencia con C# y conocimientos básicos de Python, C++ y Java.
 - Herramientas de IA como apoyo para el desarrollo y análisis de código, con revisión de los resultados.
 
-#Experiencia
+Experiencia
 
 · Duty Free del IMAS — Práctica profesional en UX/UI
 
@@ -22,7 +22,7 @@ Analicé la tienda en línea para identificar oportunidades de mejora en la expe
 
 Participé en la mejora de la estructura y el diseño del sitio informativo Profit.cr, utilizando C# y realizando ajustes para que la página se adaptara a distintos tamaños de pantalla.
 
-#Proyectos académicos
+Proyectos académicos
 
 · Califica
 
