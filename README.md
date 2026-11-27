@@ -4,11 +4,24 @@ Me gusta entender cómo funciona un sistema, encontrar qué se puede mejorar y d
 
 Tecnologías y herramientas
 
+![HTML5](https://img.shields.io/badge/HTML5-222222?style=flat-square&logo=html5&logoColor=E5D5C0)
+![CSS](https://img.shields.io/badge/CSS-222222?style=flat-square&logo=css&logoColor=E5D5C0)
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=E5D5C0)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-222222?style=flat-square&logo=bootstrap&logoColor=E5D5C0)
+![Figma](https://img.shields.io/badge/Figma-222222?style=flat-square&logo=figma&logoColor=E5D5C0)
+![C#](https://img.shields.io/badge/C%23-222222?style=flat-square)
+
 - HTML, CSS, JavaScript y Bootstrap.
 - Figma para diseñar interfaces, mockups y prototipos interactivos.
 - Análisis de sistemas y procesos de negocio mediante BPM.
 - Experiencia con C# y conocimientos básicos de Python, C++ y Java.
 - Herramientas de IA como apoyo para el desarrollo y análisis de código, con revisión de los resultados.
+
+Conocimientos básicos
+
+![Python](https://img.shields.io/badge/Python-E5D5C0?style=flat-square&logo=python&logoColor=222222)
+![C++](https://img.shields.io/badge/C%2B%2B-E5D5C0?style=flat-square&logo=cplusplus&logoColor=222222)
+![Java](https://img.shields.io/badge/Java-E5D5C0?style=flat-square)
 
 Experiencia
 
@@ -24,8 +37,15 @@ Proyectos académicos
 
 · Califica
 
-Participé en un proyecto para evaluar actividades y concursos mediante rúbricas con criterios de calificación definidos. El sistema permite registrar las puntuaciones, calcular los resultados y determinar al ganador según los criterios establecidos.
+Participé en el desarrollo del front-end de Califica, un proyecto académico para evaluar actividades y concursos mediante rúbricas con criterios de calificación definidos. El sistema permite registrar puntuaciones, calcular los resultados y determinar al ganador según los criterios establecidos.
 
 · Sistema de Gestión de Proyectos
 
 Realicé el análisis de procesos mediante BPM y elaboré mockups para definir el funcionamiento y diseño del sistema. Desarrollé interfaces con HTML, CSS, JavaScript y Bootstrap, buscando una navegación clara e intuitiva.
+
+Contacto
+
+Estoy abierta a oportunidades laborales en desarrollo web, análisis de sistemas, UX/UI y QA.
+
+www.linkedin.com/in/melanie-aguilar-3a5473224
+[melaguilarjara@gmail.com](mailto:melaguilarjara@gmail.com)
